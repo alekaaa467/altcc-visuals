@@ -3,19 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alt.cc Visuals — Minecraft 1.21.11 Fabric client: Cosmetics, Emotes, Atmosphere, FullBright, Target Glow, Custom Swords и launcher для Windows.">
-  <meta name="theme-color" content="#08050f">
+  <meta name="description" content="Alt.cc Visuals — Minecraft 1.21.11 Fabric client: жидкое стекло, интерактивное меню, аккаунты и лаунчер для Windows.">
+  <meta name="theme-color" content="#000000">
   <meta property="og:title" content="Alt.cc Visuals">
-  <meta property="og:description" content="Minimalist Minecraft Fabric visuals client + rounded Windows launcher.">
+  <meta property="og:description" content="Minecraft Fabric клиент с меню в стиле жидкого стекла, 40+ модулями и лаунчером для Windows.">
   <meta property="og:type" content="website">
-  <title>Alt.cc Visuals — Minecraft Fabric Client</title>
+  <title>Alt.cc Visuals — меню в стиле жидкого стекла</title>
   <link rel="icon" href="altcc.ico">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">К содержанию</a>
 
-  <header class="site-header">
+  <div class="scene" aria-hidden="true">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="grain"></div>
+  </div>
+
+  <header class="site-header glass">
     <a class="brand" href="#top" aria-label="Alt.cc Visuals — на главную">
       <img src="altcc.ico" alt="" class="brand-icon">
       <span>Alt<span class="brand-dot">.</span>cc</span>
@@ -27,11 +34,12 @@
     </button>
 
     <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
-      <a href="#features">Визуалы</a>
+      <a href="#demo">Демо-меню</a>
+      <a href="#features">Модули</a>
       <a href="#emotes">Эмоции</a>
       <a href="#atmosphere">Атмосфера</a>
       <a href="#launcher">Лаунчер</a>
-      <a href="#skins">Скины</a>
+      <a href="#account">Аккаунт</a>
       <a class="nav-github" href="https://github.com/alekaaa467/altcc-visuals">GitHub</a>
     </nav>
   </header>
@@ -39,15 +47,16 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-copy reveal">
-        <p class="eyebrow">Minecraft 1.21.11 · Fabric 0.19.5 · Alt.cc 3.0</p>
+        <p class="eyebrow glass-chip">Minecraft 1.21.11 · Fabric 0.19.5 · Alt.cc 3.0</p>
         <h1>Minecraft,<br><span>но со своим видом.</span></h1>
         <p class="hero-lead">
-          Alt.cc Visuals — компактный Fabric-клиент для Windows: косметика, эмоции,
-          сезонная атмосфера, подсветка, custom visuals и удобный rounded-лаунчер.
+          Alt.cc Visuals — Fabric-клиент с меню в стиле жидкого стекла:
+          40+ модулей, поиск, бинды и переключатели как в настоящем Click GUI.
+          Попробуйте демо-меню прямо на сайте.
         </p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#launcher">Запустить Alt.cc <span aria-hidden="true">→</span></a>
-          <a class="button button-secondary" href="https://github.com/alekaaa467/altcc-visuals">Исходники сайта</a>
+          <a class="button button-primary" href="#demo">Открыть демо-меню <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#launcher">Скачать лаунчер</a>
         </div>
         <ul class="hero-stats" aria-label="Краткие характеристики">
           <li><strong>Right Shift</strong><span>Alt.cc GUI</span></li>
@@ -56,20 +65,71 @@
         </ul>
       </div>
 
-      <div class="skin-stage reveal" aria-label="3D-превью Minecraft-скина">
-        <div class="stage-glow" aria-hidden="true"></div>
-        <iframe src="skin3d.html" title="Анимированная 3D-модель Minecraft-скина" loading="lazy" scrolling="no"></iframe>
-        <div class="stage-caption">
-          <span class="status-dot"></span>
-          <span>3D SkinViewer</span>
-          <small>classic / slim · full UV</small>
+      <div class="hero-side">
+        <div class="skin-stage reveal" aria-label="3D-превью Minecraft-скина">
+          <div class="stage-caption">
+            <span class="status-dot"></span>
+            <span>3D SkinViewer</span>
+            <small>classic / slim · full UV</small>
+          </div>
+          <iframe src="skin3d.html" title="Анимированная 3D-модель Minecraft-скина" loading="lazy" scrolling="no"></iframe>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Основные модули">
-      <span>Cosmetics</span><span>Emotes</span><span>FullBright</span><span>Target Glow</span>
-      <span>Pulse + Echo</span><span>Atmosphere</span><span>ZakoHeartIndicator</span><span>Optimization</span>
+    <section class="section" id="demo">
+      <div class="section-heading reveal">
+        <p class="eyebrow">LIVE DEMO</p>
+        <h2>Меню в стиле жидкого стекла.</h2>
+        <p>Тот же интерфейс, что и в клиенте: категории слева, поиск, живые переключатели и слайдеры. Настройки демо сохраняются в браузере.</p>
+      </div>
+
+      <div class="hvm-stage reveal" id="hvm-demo">
+        <div class="hvm-group glass-strong" role="application" aria-label="Интерактивное демо меню Alt.cc">
+          <aside class="hvm-side">
+            <div class="hvm-title">Alt.cc</div>
+            <div class="hvm-version">3.0 · 1.21.11</div>
+
+            <label class="hvm-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+              <input type="search" id="hvm-search" placeholder="Поиск модулей" autocomplete="off">
+            </label>
+
+            <div class="hvm-cats" role="tablist" aria-label="Категории модулей">
+              <button class="hvm-cat is-current" role="tab" aria-selected="true" data-cat="visuals" type="button"><span class="hvm-dot"></span><span>Визуалы</span></button>
+              <button class="hvm-cat" role="tab" aria-selected="false" data-cat="emotes" type="button"><span class="hvm-dot"></span><span>Эмоции</span></button>
+              <button class="hvm-cat" role="tab" aria-selected="false" data-cat="atmosphere" type="button"><span class="hvm-dot"></span><span>Атмосфера</span></button>
+              <button class="hvm-cat" role="tab" aria-selected="false" data-cat="utility" type="button"><span class="hvm-dot"></span><span>Утилиты</span></button>
+              <button class="hvm-cat" role="tab" aria-selected="false" data-cat="events" type="button"><span class="hvm-dot"></span><span>События</span></button>
+              <button class="hvm-cat" role="tab" aria-selected="false" data-cat="account" type="button"><span class="hvm-dot"></span><span>Аккаунт</span></button>
+            </div>
+
+            <div class="hvm-quicks">
+              <button class="hvm-quick" type="button" data-quick="configs" aria-label="Конфиги">
+                <span class="hvm-tip">Конфиги</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.14 12.94a7.07 7.07 0 0 0 .06-.94 7.07 7.07 0 0 0-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54A.5.5 0 0 0 13.9 2h-3.8a.5.5 0 0 0-.49.42l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.5.5 0 0 0-.6.22L2.72 8.48a.5.5 0 0 0 .12.64l2.03 1.58a7.07 7.07 0 0 0 0 1.88l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.14.24.42.34.6.22l2.39-.96c.49.38 1.03.7 1.62.94l.36 2.54c.04.24.25.42.49.42h3.8c.24 0 .45-.18.49-.42l.36-2.54a7.03 7.03 0 0 0 1.62-.94l2.39.96c.24.1.5 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64zM12 15.6A3.6 3.6 0 1 1 15.6 12 3.6 3.6 0 0 1 12 15.6"/></svg>
+              </button>
+              <button class="hvm-quick" type="button" data-quick="presets" aria-label="Пресеты">
+                <span class="hvm-tip">Пресеты</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zm-9 9h7v7H4zm9 3.5a3.5 3.5 0 1 1 3.5 3.5 3.5 3.5 0 0 1-3.5-3.5"/></svg>
+              </button>
+              <button class="hvm-quick" type="button" data-quick="theme" aria-label="Цвет темы">
+                <span class="hvm-tip">Цвет темы</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.42-4.03-8-9-8m-5.5 9a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0m3-4a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0m5 1a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0"/></svg>
+              </button>
+              <button class="hvm-quick" type="button" data-quick="reset" aria-label="Сбросить демо">
+                <span class="hvm-tip">Сброс</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.65 6.35A8 8 0 1 0 19.73 14h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4z"/></svg>
+              </button>
+            </div>
+          </aside>
+
+          <div class="hvm-scroll" id="hvm-scroll">
+            <div class="hvm-content" id="hvm-content"><!-- categories render in script.js --></div>
+          </div>
+        </div>
+        <p class="hvm-note muted">Подсказка: перетаскивайте слайдеры, включайте модули и проверьте поиск — состояние сохраняется в этом браузере.</p>
+      </div>
     </section>
 
     <section class="section" id="features">
@@ -80,55 +140,55 @@
       </div>
 
       <div class="feature-grid">
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">✦</div>
           <p class="card-kicker">COSMETICS</p>
           <h3>Cosmetic</h3>
           <p>One-column picker, rendered capes и 3D previews, model scale, show-on-others. Cosmetics доступны прямо в Click GUI.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">◈</div>
           <p class="card-kicker">CUSTOMIZATION</p>
           <h3>Custom Swords</h3>
           <p>Custom rendering мечей, custom pet, china hat, customization и отдельные custom-настройки моделей.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">◎</div>
           <p class="card-kicker">CHINA HAT</p>
           <h3>China Hat</h3>
           <p>Дополнительный головной аксессуар с сохраняемыми параметрами и единым визуальным стилем Alt.cc.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">☀</div>
           <p class="card-kicker">VISIBILITY</p>
           <h3>FullBright</h3>
           <p>Полная яркость для более чистого обзора. Предыдущее состояние gamma и night vision аккуратно восстанавливается.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">✧</div>
           <p class="card-kicker">TARGET GLOW</p>
           <h3>Target Glow</h3>
           <p>Подсветка цели с безопасным восстановлением предыдущего состояния после отключения.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">◌</div>
           <p class="card-kicker">PULSE + ECHO</p>
           <h3>Pulse + Echo</h3>
           <p>Отдельный visual-модуль из зарегистрированного Alt.cc profile; сохраняется вместе с остальными визуалами.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">⌖</div>
           <p class="card-kicker">TARGET INFO</p>
           <h3>ZakoHeartIndicator</h3>
           <p>Индикатор здоровья цели под перекрестием и связанная target-информация для более читаемого боя.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">⚙</div>
           <p class="card-kicker">UTILS</p>
           <h3>Optimization</h3>
           <p>Единый модуль оптимизации; единственный режим — <strong>Ультра</strong>. Выбор других режимов и урезанные пресеты отсутствуют.</p>
         </article>
-        <article class="feature-card reveal">
+        <article class="feature-card glass reveal">
           <div class="card-icon">?</div>
           <p class="card-kicker">ASSIST</p>
           <h3>Assist</h3>
@@ -137,7 +197,7 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="emotes">
+    <section class="section" id="emotes">
       <div class="section-heading reveal">
         <p class="eyebrow">EMOTES</p>
         <h2>Локальное emotion wheel.</h2>
@@ -145,18 +205,18 @@
       </div>
 
       <div class="emote-layout">
-        <div class="emote-wheel reveal" aria-label="Список локальных эмоций">
+        <div class="emote-wheel glass reveal" aria-label="Список локальных эмоций">
           <div class="wheel-core"><strong>B</strong><span>Emotes</span></div>
-          <span class="emote-chip chip-1">DANCE</span>
-          <span class="emote-chip chip-2">TWERK</span>
-          <span class="emote-chip chip-3">SKIBIDI</span>
-          <span class="emote-chip chip-4">MOG</span>
-          <span class="emote-chip chip-5">SIXTY_SEVEN</span>
-          <span class="emote-chip chip-6">SPIN</span>
-          <span class="emote-chip chip-7">JERK</span>
-          <span class="emote-chip chip-8">CLAP</span>
+          <span class="emote-chip glass chip-1">DANCE</span>
+          <span class="emote-chip glass chip-2">TWERK</span>
+          <span class="emote-chip glass chip-3">SKIBIDI</span>
+          <span class="emote-chip glass chip-4">MOG</span>
+          <span class="emote-chip glass chip-5">SIXTY_SEVEN</span>
+          <span class="emote-chip glass chip-6">SPIN</span>
+          <span class="emote-chip glass chip-7">JERK</span>
+          <span class="emote-chip glass chip-8">CLAP</span>
         </div>
-        <div class="emote-list reveal">
+        <div class="emote-list glass reveal">
           <h3>Доступные действия</h3>
           <div class="emote-tags">
             <span>DANCE</span><span>TWERK</span><span>SKIBIDI</span><span>MOG</span>
@@ -175,23 +235,23 @@
         <p>Seasonal weather, particles, snow trails и сезонные эффекты мира без замены всего блока снега текстурой.</p>
       </div>
       <div class="season-grid">
-        <article class="season-card winter reveal"><span class="season-symbol">❄</span><h3>Зима</h3><p>Snow + trails, зимние частицы и холодная атмосфера.</p></article>
-        <article class="season-card spring reveal"><span class="season-symbol">❀</span><h3>Весна</h3><p>Лёгкие seasonal-частицы и обновлённый вид мира.</p></article>
-        <article class="season-card summer reveal"><span class="season-symbol">☀</span><h3>Лето</h3><p>Яркая сезонная атмосфера и соответствующие visual-эффекты.</p></article>
-        <article class="season-card autumn reveal"><span class="season-symbol">❁</span><h3>Осень</h3><p>Осенние частицы, погодные эффекты и атмосферное оформление.</p></article>
+        <article class="season-card winter glass reveal"><span class="season-symbol">❄</span><h3>Зима</h3><p>Snow + trails, зимние частицы и холодная атмосфера.</p></article>
+        <article class="season-card spring glass reveal"><span class="season-symbol">❀</span><h3>Весна</h3><p>Лёгкие seasonal-частицы и обновлённый вид мира.</p></article>
+        <article class="season-card summer glass reveal"><span class="season-symbol">☀</span><h3>Лето</h3><p>Яркая сезонная атмосфера и соответствующие visual-эффекты.</p></article>
+        <article class="season-card autumn glass reveal"><span class="season-symbol">❁</span><h3>Осень</h3><p>Осенние частицы, погодные эффекты и атмосферное оформление.</p></article>
       </div>
     </section>
 
-    <section class="section section-alt" id="events">
+    <section class="section" id="events">
       <div class="section-heading reveal">
         <p class="eyebrow">EVENTS</p>
         <h2>Event modules.</h2>
       </div>
       <div class="event-list reveal">
-        <article><h3>Event Auto Tag</h3><p>Автоматические теги и FriendBook-интеграция.</p></article>
-        <article><h3>Event Totem Pop</h3><p>События активации тотема.</p></article>
-        <article><h3>Event Attack Log</h3><p>Журнал атак.</p></article>
-        <article><h3>Event Death Log</h3><p>Журнал смертей.</p></article>
+        <article class="glass"><h3>Event Auto Tag</h3><p>Автоматические теги и FriendBook-интеграция.</p></article>
+        <article class="glass"><h3>Event Totem Pop</h3><p>События активации тотема.</p></article>
+        <article class="glass"><h3>Event Attack Log</h3><p>Журнал атак.</p></article>
+        <article class="glass"><h3>Event Death Log</h3><p>Журнал смертей.</p></article>
       </div>
     </section>
 
@@ -203,7 +263,7 @@
       </div>
 
       <div class="launcher-grid">
-        <div class="launcher-info reveal">
+        <div class="launcher-info glass reveal">
           <h3>Требования</h3>
           <ul>
             <li><strong>Windows</strong> + rounded <code>AltLauncher.exe</code></li>
@@ -219,7 +279,7 @@
           </div>
         </div>
 
-        <div class="launcher-info reveal">
+        <div class="launcher-info glass reveal">
           <h3>Прямой запуск</h3>
           <pre class="terminal"><code>.\gradlew.bat check
 .\runclient.bat</code></pre>
@@ -232,21 +292,21 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="skins">
+    <section class="section" id="skins">
       <div class="section-heading reveal">
         <p class="eyebrow">SKINS · ELY.BY</p>
         <h2>Локальные PNG и ready-made skins.</h2>
       </div>
       <div class="skins-grid">
-        <article class="reveal">
+        <article class="glass reveal">
           <h3>Local PNG</h3>
           <p>Minecraft skin <code>64×64</code> или <code>64×32</code>, classic/slim. Файлы хранятся в <code>Alt.cc/skins</code>. Пароли, токены и аккаунты не сохраняются.</p>
         </article>
-        <article class="reveal">
+        <article class="glass reveal">
           <h3>Ely.by</h3>
           <p>Source nickname + target nickname. Endpoint: <code>https://skinsystem.ely.by/skins/{nickname}.png</code>. Скачанный скин кэшируется как <code>Ely-{nickname}.png</code>.</p>
         </article>
-        <article class="reveal">
+        <article class="glass reveal">
           <h3>In-game</h3>
           <p><code>CustomSkinManager</code> заменяет <code>SkinTextures.body</code>, сохраняя cape / elytra / model / secure. Local player matching case-insensitive; cape rendering поддерживается <code>CustomCapeMixin</code>.</p>
         </article>
@@ -259,12 +319,12 @@
         <h2>Всё вокруг визуалов — в одном лаунчере.</h2>
       </div>
       <div class="two-columns reveal">
-        <div>
+        <div class="glass">
           <h3>Workshop</h3>
           <p>Моды <code>.jar</code>; resource packs <code>.zip</code> + folders; modpacks <code>.zip</code>, <code>.mrpack</code>, <code>.json</code> + folders; per-world datapacks <code>.zip</code> + folders. Scan / add / copy / refresh / open; <strong>modpacks не применяются автоматически</strong>.</p>
           <p class="muted"><code>run/mods</code>, <code>run/resourcepacks</code>, <code>modpacks</code>, <code>run/datapacks</code>, <code>run/saves/&lt;world&gt;/datapacks</code>. Встроенная мастерская + Modrinth.</p>
         </div>
-        <div>
+        <div class="glass">
           <h3>Friends</h3>
           <p>Embedded Chromium <code>WebBrowserScreen</code>, <code>SteamFriendsPage</code>, <code>FriendBook</code>; <code>Friends</code>, <code>Groups</code>, <code>Chats</code>, <code>Clips</code>; search, chat, add / send, online / in-game / offline. <code>Groups</code> и <code>Clips</code> — placeholders.</p>
           <p class="muted">Данные Friends локальные. Нет Steam Network, remote emotes sync, passwords или tokens.</p>
@@ -272,7 +332,56 @@
       </div>
     </section>
 
-    <section class="cta reveal">
+    <section class="section account-section" id="account">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ACCOUNT</p>
+        <h2>Аккаунт на сайте.</h2>
+        <p>Войдите, чтобы сохранять настройки меню, пресеты и профиль в этом браузере. Поддерживается вход через GitHub или локальный никнейм.</p>
+      </div>
+
+      <div class="account-shell glass reveal" id="account-shell">
+        <div class="account-guest" id="account-guest">
+          <div class="account-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.47v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.68.92.68 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"/></svg>
+          </div>
+          <h3>Вход в Alt.cc ID</h3>
+          <p class="muted">Данные хранятся только в вашем браузере (localStorage). Никаких паролей на сервер не отправляется.</p>
+          <form class="account-form" id="account-form">
+            <label class="glass-input">
+              <span>Никнейм или GitHub логин</span>
+              <input type="text" id="account-name" name="name" placeholder="alekaaa467" autocomplete="username" required maxlength="32">
+            </label>
+            <div class="account-actions">
+              <button class="button button-primary" type="submit">Войти</button>
+              <button class="button button-secondary" type="button" id="account-github">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.47v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.68.92.68 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"/></svg>
+                Войти через GitHub
+              </button>
+            </div>
+          </form>
+          <p class="account-hint muted" id="account-hint">Аккаунт синхронизирует состояние демо-меню, пресеты и избранные модули.</p>
+        </div>
+
+        <div class="account-user" id="account-user" hidden>
+          <div class="account-avatar" id="account-avatar" aria-hidden="true">A</div>
+          <div class="account-meta">
+            <h3 id="account-display">alekaaa467</h3>
+            <p class="muted" id="account-sub">Локальный профиль · синхронизация выключена</p>
+          </div>
+          <dl class="account-stats">
+            <div><dt>Модулей включено</dt><dd id="stat-modules">0</dd></div>
+            <div><dt>Пресетов</dt><dd id="stat-presets">0</dd></div>
+            <div><dt>Синхронизация</dt><dd id="stat-sync">localStorage</dd></div>
+          </dl>
+          <div class="account-actions">
+            <a class="button button-secondary" href="https://github.com/alekaaa467" target="_blank" rel="noopener" id="account-profile-link">Профиль GitHub</a>
+            <button class="button button-ghost" type="button" id="account-logout">Выйти</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta glass reveal">
       <p class="eyebrow">ALT.CC</p>
       <h2>Запускай свой профиль. Остальное лаунчер подхватит.</h2>
       <div class="hero-actions">
@@ -287,6 +396,8 @@
     <p>Alt.cc Visuals · Fabric client + Windows launcher</p>
     <a href="https://github.com/alekaaa467/altcc-visuals">GitHub</a>
   </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="script.js"></script>
 </body>
