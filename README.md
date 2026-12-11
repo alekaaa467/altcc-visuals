@@ -18,4 +18,4 @@ Open `http://localhost:8080`.
 
 ## Deploy
 
-Push `main`. `.github/workflows/pages.yml` builds nothing and uploads this directory to GitHub Pages. In repository **Settings → Pages**, select **GitHub Actions** as the source.
+Push `main`. GitHub Pages serves this directory from `main / root`. In repository **Settings → Pages**, select **Deploy from a branch**, `main`, `/ (root)`. The `.nojekyll` file disables Jekyll processing.
