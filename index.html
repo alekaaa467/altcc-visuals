@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alt.cc Visuals — Minecraft 1.21.11 Fabric client: Cosmetics, Emotes, Atmosphere, FullBright, Target Glow, Custom Swords и launcher для Windows.">
+  <meta name="theme-color" content="#08050f">
+  <meta property="og:title" content="Alt.cc Visuals">
+  <meta property="og:description" content="Minimalist Minecraft Fabric visuals client + rounded Windows launcher.">
+  <meta property="og:type" content="website">
+  <title>Alt.cc Visuals — Minecraft Fabric Client</title>
+  <link rel="icon" href="altcc.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Alt.cc Visuals — на главную">
+      <img src="altcc.ico" alt="" class="brand-icon">
+      <span>Alt<span class="brand-dot">.</span>cc</span>
+      <small>VISUALS</small>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="#features">Визуалы</a>
+      <a href="#emotes">Эмоции</a>
+      <a href="#atmosphere">Атмосфера</a>
+      <a href="#launcher">Лаунчер</a>
+      <a href="#skins">Скины</a>
+      <a class="nav-github" href="https://github.com/alekaaa467/altcc-visuals">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Minecraft 1.21.11 · Fabric 0.19.5 · Alt.cc 3.0</p>
+        <h1>Minecraft,<br><span>но со своим видом.</span></h1>
+        <p class="hero-lead">
+          Alt.cc Visuals — компактный Fabric-клиент для Windows: косметика, эмоции,
+          сезонная атмосфера, подсветка, custom visuals и удобный rounded-лаунчер.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#launcher">Запустить Alt.cc <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="https://github.com/alekaaa467/altcc-visuals">Исходники сайта</a>
+        </div>
+        <ul class="hero-stats" aria-label="Краткие характеристики">
+          <li><strong>Right Shift</strong><span>Alt.cc GUI</span></li>
+          <li><strong>B</strong><span>Emotion Wheel</span></li>
+          <li><strong>Shift + Tab</strong><span>Friends</span></li>
+        </ul>
+      </div>
+
+      <div class="skin-stage reveal" aria-label="3D-превью Minecraft-скина">
+        <div class="stage-glow" aria-hidden="true"></div>
+        <iframe src="skin3d.html" title="Анимированная 3D-модель Minecraft-скина" loading="lazy" scrolling="no"></iframe>
+        <div class="stage-caption">
+          <span class="status-dot"></span>
+          <span>3D SkinViewer</span>
+          <small>classic / slim · full UV</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Основные модули">
+      <span>Cosmetics</span><span>Emotes</span><span>FullBright</span><span>Target Glow</span>
+      <span>Pulse + Echo</span><span>Atmosphere</span><span>ZakoHeartIndicator</span><span>Optimization</span>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ALT.CC MODULES</p>
+        <h2>Визуалы без лишнего шума.</h2>
+        <p>Модули встроены в клиент и управляются через <strong>Right Shift</strong>. Настройки сохраняются, поиск и scrolling помогают быстро находить нужное.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="card-icon">✦</div>
+          <p class="card-kicker">COSMETICS</p>
+          <h3>Cosmetic</h3>
+          <p>One-column picker, rendered capes и 3D previews, model scale, show-on-others. Cosmetics доступны прямо в Click GUI.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">◈</div>
+          <p class="card-kicker">CUSTOMIZATION</p>
+          <h3>Custom Swords</h3>
+          <p>Custom rendering мечей, custom pet, china hat, customization и отдельные custom-настройки моделей.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">◎</div>
+          <p class="card-kicker">CHINA HAT</p>
+          <h3>China Hat</h3>
+          <p>Дополнительный головной аксессуар с сохраняемыми параметрами и единым визуальным стилем Alt.cc.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">☀</div>
+          <p class="card-kicker">VISIBILITY</p>
+          <h3>FullBright</h3>
+          <p>Полная яркость для более чистого обзора. Предыдущее состояние gamma и night vision аккуратно восстанавливается.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">✧</div>
+          <p class="card-kicker">TARGET GLOW</p>
+          <h3>Target Glow</h3>
+          <p>Подсветка цели с безопасным восстановлением предыдущего состояния после отключения.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">◌</div>
+          <p class="card-kicker">PULSE + ECHO</p>
+          <h3>Pulse + Echo</h3>
+          <p>Отдельный visual-модуль из зарегистрированного Alt.cc profile; сохраняется вместе с остальными визуалами.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">⌖</div>
+          <p class="card-kicker">TARGET INFO</p>
+          <h3>ZakoHeartIndicator</h3>
+          <p>Индикатор здоровья цели под перекрестием и связанная target-информация для более читаемого боя.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">⚙</div>
+          <p class="card-kicker">UTILS</p>
+          <h3>Optimization</h3>
+          <p>Единый модуль оптимизации; единственный режим — <strong>Ультра</strong>. Выбор других режимов и урезанные пресеты отсутствуют.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon">?</div>
+          <p class="card-kicker">ASSIST</p>
+          <h3>Assist</h3>
+          <p>Настраиваемые item keybinds для Really World, Fun Time и Holly World; display-name matching. Неизвестные server-specific items требуют проверки.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="emotes">
+      <div class="section-heading reveal">
+        <p class="eyebrow">EMOTES</p>
+        <h2>Локальное emotion wheel.</h2>
+        <p>Нажми <kbd>B</kbd>. Выбор напрямую, speed, looping, third-person, stop-on-move и stop; без remote sync. Внешнего сервера и модуля <code>Emotions</code> нет.</p>
+      </div>
+
+      <div class="emote-layout">
+        <div class="emote-wheel reveal" aria-label="Список локальных эмоций">
+          <div class="wheel-core"><strong>B</strong><span>Emotes</span></div>
+          <span class="emote-chip chip-1">DANCE</span>
+          <span class="emote-chip chip-2">TWERK</span>
+          <span class="emote-chip chip-3">SKIBIDI</span>
+          <span class="emote-chip chip-4">MOG</span>
+          <span class="emote-chip chip-5">SIXTY_SEVEN</span>
+          <span class="emote-chip chip-6">SPIN</span>
+          <span class="emote-chip chip-7">JERK</span>
+          <span class="emote-chip chip-8">CLAP</span>
+        </div>
+        <div class="emote-list reveal">
+          <h3>Доступные действия</h3>
+          <div class="emote-tags">
+            <span>DANCE</span><span>TWERK</span><span>SKIBIDI</span><span>MOG</span>
+            <span>SIXTY_SEVEN</span><span>SPIN</span><span>JERK</span><span>CLAP</span>
+            <span>BOW</span><span>FACEPALM</span><span>POINT</span>
+          </div>
+          <p class="muted">EmotionPlayback поддерживает looping, speed и корректную остановку; движение игрока может остановить эмоцию в зависимости от настройки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="atmosphere">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ATMOSPHERE</p>
+        <h2>Четыре сезона одним модулем.</h2>
+        <p>Seasonal weather, particles, snow trails и сезонные эффекты мира без замены всего блока снега текстурой.</p>
+      </div>
+      <div class="season-grid">
+        <article class="season-card winter reveal"><span class="season-symbol">❄</span><h3>Зима</h3><p>Snow + trails, зимние частицы и холодная атмосфера.</p></article>
+        <article class="season-card spring reveal"><span class="season-symbol">❀</span><h3>Весна</h3><p>Лёгкие seasonal-частицы и обновлённый вид мира.</p></article>
+        <article class="season-card summer reveal"><span class="season-symbol">☀</span><h3>Лето</h3><p>Яркая сезонная атмосфера и соответствующие visual-эффекты.</p></article>
+        <article class="season-card autumn reveal"><span class="season-symbol">❁</span><h3>Осень</h3><p>Осенние частицы, погодные эффекты и атмосферное оформление.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="events">
+      <div class="section-heading reveal">
+        <p class="eyebrow">EVENTS</p>
+        <h2>Event modules.</h2>
+      </div>
+      <div class="event-list reveal">
+        <article><h3>Event Auto Tag</h3><p>Автоматические теги и FriendBook-интеграция.</p></article>
+        <article><h3>Event Totem Pop</h3><p>События активации тотема.</p></article>
+        <article><h3>Event Attack Log</h3><p>Журнал атак.</p></article>
+        <article><h3>Event Death Log</h3><p>Журнал смертей.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="launcher">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WINDOWS LAUNCHER</p>
+        <h2>Одна кнопка <code>Играть</code>.</h2>
+        <p>Минималистичный rounded <code>.exe</code> находит проект Alt.cc, Java/Gradle и запускает Minecraft с Fabric и всеми зарегистрированными visuals. Лаунчер не запускает vanilla-профиль.</p>
+      </div>
+
+      <div class="launcher-grid">
+        <div class="launcher-info reveal">
+          <h3>Требования</h3>
+          <ul>
+            <li><strong>Windows</strong> + rounded <code>AltLauncher.exe</code></li>
+            <li><strong>Minecraft</strong> 1.21.11 + Fabric 0.19.5</li>
+            <li><strong>Java 21</strong> для Minecraft; <strong>JDK 25</strong> для Gradle</li>
+            <li><strong>Проект</strong> <code>C:\Users\User\Desktop\Alt.cc</code> или <code>ALTCC_PROJECT_DIR</code></li>
+            <li><strong>JAVA_HOME</strong> и <strong>GRADLE_USER_HOME</strong></li>
+          </ul>
+          <div class="command-card">
+            <p>Построить <code>.exe</code> из корня Alt.cc:</p>
+            <pre><code id="build-command">.\build-fitcoin-style-launcher-exe.bat</code></pre>
+            <button class="copy-button" type="button" data-copy="build-command">Копировать</button>
+          </div>
+        </div>
+
+        <div class="launcher-info reveal">
+          <h3>Прямой запуск</h3>
+          <pre class="terminal"><code>.\gradlew.bat check
+.\runclient.bat</code></pre>
+          <p class="muted">Либо кнопка <strong>Играть</strong> в <code>AltLauncher.exe</code>. Внутри выполняется <code>runClient</code> с <code>-Pminecraft_xmx</code>, <code>-Pminecraft_username</code>, <code>minecraft_username</code>, <code>minecraft_xmx</code>, <code>ALTCC_USERNAME</code> и <code>ALTCC_SKIN_FILE</code>.</p>
+          <div class="command-card">
+            <p>Отдельный installer:</p>
+            <pre><code>.\build-installer-for-launcher.bat</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skins">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SKINS · ELY.BY</p>
+        <h2>Локальные PNG и ready-made skins.</h2>
+      </div>
+      <div class="skins-grid">
+        <article class="reveal">
+          <h3>Local PNG</h3>
+          <p>Minecraft skin <code>64×64</code> или <code>64×32</code>, classic/slim. Файлы хранятся в <code>Alt.cc/skins</code>. Пароли, токены и аккаунты не сохраняются.</p>
+        </article>
+        <article class="reveal">
+          <h3>Ely.by</h3>
+          <p>Source nickname + target nickname. Endpoint: <code>https://skinsystem.ely.by/skins/{nickname}.png</code>. Скачанный скин кэшируется как <code>Ely-{nickname}.png</code>.</p>
+        </article>
+        <article class="reveal">
+          <h3>In-game</h3>
+          <p><code>CustomSkinManager</code> заменяет <code>SkinTextures.body</code>, сохраняя cape / elytra / model / secure. Local player matching case-insensitive; cape rendering поддерживается <code>CustomCapeMixin</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="workshop">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WORKSHOP · FRIENDS</p>
+        <h2>Всё вокруг визуалов — в одном лаунчере.</h2>
+      </div>
+      <div class="two-columns reveal">
+        <div>
+          <h3>Workshop</h3>
+          <p>Моды <code>.jar</code>; resource packs <code>.zip</code> + folders; modpacks <code>.zip</code>, <code>.mrpack</code>, <code>.json</code> + folders; per-world datapacks <code>.zip</code> + folders. Scan / add / copy / refresh / open; <strong>modpacks не применяются автоматически</strong>.</p>
+          <p class="muted"><code>run/mods</code>, <code>run/resourcepacks</code>, <code>modpacks</code>, <code>run/datapacks</code>, <code>run/saves/&lt;world&gt;/datapacks</code>. Встроенная мастерская + Modrinth.</p>
+        </div>
+        <div>
+          <h3>Friends</h3>
+          <p>Embedded Chromium <code>WebBrowserScreen</code>, <code>SteamFriendsPage</code>, <code>FriendBook</code>; <code>Friends</code>, <code>Groups</code>, <code>Chats</code>, <code>Clips</code>; search, chat, add / send, online / in-game / offline. <code>Groups</code> и <code>Clips</code> — placeholders.</p>
+          <p class="muted">Данные Friends локальные. Нет Steam Network, remote emotes sync, passwords или tokens.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta reveal">
+      <p class="eyebrow">ALT.CC</p>
+      <h2>Запускай свой профиль. Остальное лаунчер подхватит.</h2>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#launcher">Инструкция запуска</a>
+        <a class="button button-secondary" href="https://github.com/alekaaa467/altcc-visuals">Открыть GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-small" href="#top"><img src="altcc.ico" alt=""><span>Alt<span class="brand-dot">.</span>cc</span></a>
+    <p>Alt.cc Visuals · Fabric client + Windows launcher</p>
+    <a href="https://github.com/alekaaa467/altcc-visuals">GitHub</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
