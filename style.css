@@ -1217,3 +1217,165 @@ kbd {
   .reveal { opacity: 1; transform: none; transition: none; }
   .hvm-toggle::after, .hvm-check::after { transition: none; }
 }
+
+/* ---------- Minecraft-style visual pass ---------- */
+
+:root {
+  --mc-stone: #3b3b3b;
+  --mc-stone-dark: #2b2b2b;
+  --mc-green: #5c9e48;
+  --mc-green-light: #8bcf6b;
+  --mc-green-dark: #2f5d24;
+  --mc-bevel-light: #8c8c8c;
+  --mc-bevel-dark: #171717;
+  --mc-text: #f2f2f2;
+}
+
+body {
+  background: #6b4a2f url('dirt.png') repeat !important;
+  color: var(--mc-text) !important;
+  font-family: ui-monospace, "Courier New", monospace !important;
+  image-rendering: pixelated;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 64px;
+  background: url('grass.png') repeat-x;
+  z-index: -1;
+}
+
+.scene { display: none !important; }
+
+h1, h2, h3, .brand span, .eyebrow, .hero-stats strong, .hero-stats span {
+  font-family: ui-monospace, "Courier New", monospace !important;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 #151515;
+  letter-spacing: 0.04em;
+}
+
+h1 { font-size: clamp(3rem, 8vw, 6rem) !important; line-height: 0.95 !important; }
+h1 span { color: var(--mc-green-light) !important; }
+
+.site-header,
+.glass,
+.glass-strong,
+.glass-chip,
+.feature-card,
+.season-card,
+.emote-wheel,
+.emote-chip,
+.emote-list,
+.launcher-info,
+.download-card,
+.skins-grid article,
+.event-list article,
+.two-columns > div,
+.account-shell,
+.cta,
+.hvm-group,
+.hvm-side,
+.hvm-card,
+.hvm-cat,
+.hvm-quick,
+.hvm-search,
+.glass-input {
+  background: var(--mc-stone) url('stone.png') !important;
+  border: 3px solid !important;
+  border-color: var(--mc-bevel-light) var(--mc-bevel-dark) var(--mc-bevel-dark) var(--mc-bevel-light) !important;
+  border-radius: 0 !important;
+  box-shadow: inset 2px 2px 0 rgba(255,255,255,0.12), inset -2px -2px 0 rgba(0,0,0,0.38), 0 5px 0 rgba(0,0,0,0.35) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.site-header { position: sticky; top: 0; z-index: 20; }
+
+.button,
+button {
+  background: #6b6b6b !important;
+  color: #fff !important;
+  font-family: ui-monospace, "Courier New", monospace !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0 #151515;
+  border: 3px solid !important;
+  border-color: var(--mc-bevel-light) var(--mc-bevel-dark) var(--mc-bevel-dark) var(--mc-bevel-light) !important;
+  border-radius: 0 !important;
+  box-shadow: inset 2px 2px 0 rgba(255,255,255,0.12), inset -2px -2px 0 rgba(0,0,0,0.35) !important;
+}
+
+.button:hover, button:hover { background: #7a7a7a !important; transform: translateY(-1px); }
+
+.button-primary,
+button.button-primary {
+  background: var(--mc-green) !important;
+  border-color: var(--mc-green-light) var(--mc-green-dark) var(--mc-green-dark) var(--mc-green-light) !important;
+}
+
+.button-primary:hover { background: #6aad54 !important; }
+
+.nav-github { color: var(--mc-green-light); }
+
+.logo-stage {
+  background: linear-gradient(to bottom, #79b8f0 0 62%, #6b4a2f 62% 100%) !important;
+  position: relative;
+  min-height: 360px;
+}
+
+.logo-stage::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 62%;
+  height: 26px;
+  background: url('grass.png') repeat-x;
+  z-index: 1;
+}
+
+.logo-stage img {
+  z-index: 2;
+  width: min(68%, 300px);
+  image-rendering: pixelated;
+  border: 4px solid #151515;
+  background: #0e1213;
+}
+
+.stage-caption {
+  background: #2b2b2b !important;
+  border: 2px solid;
+  border-color: var(--mc-bevel-light) var(--mc-bevel-dark) var(--mc-bevel-dark) var(--mc-bevel-light);
+  border-radius: 0 !important;
+  backdrop-filter: none !important;
+}
+
+.status-dot { background: var(--mc-green-light) !important; box-shadow: 0 0 10px var(--mc-green-light) !important; }
+
+.hvm-side { background: var(--mc-stone-dark) url('stone.png') !important; }
+.hvm-cat.is-current { background: var(--mc-green) !important; }
+.hvm-dot { background: var(--mc-green-light) !important; }
+.hvm-toggle, .hvm-check { border-color: var(--mc-bevel-light) var(--mc-bevel-dark) var(--mc-bevel-dark) var(--mc-bevel-light) !important; background: #1d1d1d !important; }
+.hvm-card-name, .hvm-title, .hvm-version { color: #fff !important; }
+.hvm-card-desc, .hvm-tip, .muted { color: #c8c8c8 !important; }
+
+input, textarea, select {
+  background: #1a1a1a !important;
+  color: #fff !important;
+  border: 2px solid !important;
+  border-color: #111 #777 #777 #111 !important;
+  border-radius: 0 !important;
+  font-family: ui-monospace, "Courier New", monospace !important;
+}
+
+.account-badge, .account-avatar { background: var(--mc-green) url('stone.png') !important; border: 3px solid #151515; }
+
+.site-footer { background: rgba(20, 20, 20, 0.86); border-top: 3px solid #151515; }
+
+.toast {
+  background: #2b2b2b !important;
+  border: 3px solid;
+  border-color: var(--mc-bevel-light) var(--mc-bevel-dark) var(--mc-bevel-dark) var(--mc-bevel-light) !important;
+  border-radius: 0 !important;
+}
+
