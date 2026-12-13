@@ -907,6 +907,19 @@ kbd {
 
 /* ---------- launcher ---------- */
 
+.download-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 18px;
+  padding: 22px 26px;
+  border-radius: var(--radius-l);
+}
+
+.download-card strong { font-size: 1.1rem; }
+.download-card p { margin: 6px 0 0; color: rgba(255, 255, 255, 0.62); font-size: 0.9rem; }
+
 .launcher-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1159,6 +1172,7 @@ kbd {
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; padding-top: 60px; }
   .emote-layout, .launcher-grid, .two-columns { grid-template-columns: 1fr; }
+  .download-card { flex-direction: column; align-items: flex-start; }
   .hvm-group { flex-direction: column; min-height: 0; }
   .hvm-side { flex: none; box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.06); }
   .hvm-quicks { padding-top: 12px; }
