@@ -1379,3 +1379,61 @@ input, textarea, select {
   border-radius: 0 !important;
 }
 
+/* ---------- launcher photo background + dark buttons ---------- */
+
+body {
+  background:
+    linear-gradient(rgba(5, 7, 11, 0.78), rgba(5, 7, 11, 0.88)),
+    url('background.jpg') center center / cover fixed !important;
+}
+
+body::before { display: none !important; }
+.scene { display: none !important; }
+
+.button,
+button,
+.button-primary,
+.button-secondary,
+.button-ghost {
+  background: #1b1e1b !important;
+  color: #eef3ef !important;
+  border-color: #3a403a #0a0c0a #0a0c0a #3a403a !important;
+  box-shadow: inset 2px 2px 0 rgba(255,255,255,0.06), inset -2px -2px 0 rgba(0,0,0,0.5), 0 4px 0 #0a0c0a !important;
+}
+
+.button:hover,
+button:hover,
+.button-primary:hover,
+.button-secondary:hover,
+.button-ghost:hover { background: #262b26 !important; }
+
+.button-primary {
+  border-color: #3f6b3a #12200f #12200f #3f6b3a !important;
+}
+
+.installer-panel {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 26px 30px;
+  background: #202420 url('stone.png') !important;
+}
+
+.installer-logo {
+  width: 96px;
+  height: 96px;
+  flex: none;
+  image-rendering: pixelated;
+  border: 4px solid #0a0c0a;
+}
+
+.installer-copy { flex: 1; }
+.installer-copy h3 { margin: 0 0 8px; }
+.installer-copy p { margin: 0 0 6px; line-height: 1.55; }
+.installer-copy code { color: #9fe6a3; }
+
+@media (max-width: 720px) {
+  .installer-panel { flex-direction: column; align-items: flex-start; }
+  .installer-logo { width: 72px; height: 72px; }
+}
+

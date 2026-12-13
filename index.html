@@ -261,41 +261,14 @@
         <p>Минималистичный rounded <code>.exe</code> находит проект Alt.cc, Java/Gradle и запускает Minecraft с Fabric и всеми зарегистрированными visuals. Лаунчер не запускает vanilla-профиль.</p>
       </div>
 
-      <div class="download-card glass reveal">
-        <div>
-          <strong>AltLauncher-Setup.exe</strong>
-          <p>Установщик лаунчера Alt.cc · версия 3.0 · Windows · ~190 MB</p>
+      <div class="installer-panel glass reveal">
+        <img src="altcc-logo.png" alt="" class="installer-logo">
+        <div class="installer-copy">
+          <h3>AltLauncher-Setup.exe</h3>
+          <p>Установщик сам подготовит папки для версии визуалов: <code>run/mods</code>, <code>run/resourcepacks</code>, <code>run/datapacks</code>, <code>modpacks</code>, <code>skins</code> и ярлык на рабочем столе.</p>
+          <p class="muted">Windows · Alt.cc Launcher 3.0 · установка за пару кликов.</p>
         </div>
-        <a class="button button-primary" href="https://github.com/alekaaa467/altcc-visuals/releases/download/v3.0/AltLauncher-Setup.exe" download>Скачать установщик</a>
-      </div>
-
-      <div class="launcher-grid">
-        <div class="launcher-info glass reveal">
-          <h3>Требования</h3>
-          <ul>
-            <li><strong>Windows</strong> + rounded <code>AltLauncher.exe</code></li>
-            <li><strong>Minecraft</strong> 1.21.11 + Fabric 0.19.5</li>
-            <li><strong>Java 21</strong> для Minecraft; <strong>JDK 25</strong> для Gradle</li>
-            <li><strong>Проект</strong> <code>C:\Users\User\Desktop\Alt.cc</code> или <code>ALTCC_PROJECT_DIR</code></li>
-            <li><strong>JAVA_HOME</strong> и <strong>GRADLE_USER_HOME</strong></li>
-          </ul>
-          <div class="command-card">
-            <p>Построить <code>.exe</code> из корня Alt.cc:</p>
-            <pre><code id="build-command">.\build-fitcoin-style-launcher-exe.bat</code></pre>
-            <button class="copy-button" type="button" data-copy="build-command">Копировать</button>
-          </div>
-        </div>
-
-        <div class="launcher-info glass reveal">
-          <h3>Прямой запуск</h3>
-          <pre class="terminal"><code>.\gradlew.bat check
-.\runclient.bat</code></pre>
-          <p class="muted">Либо кнопка <strong>Играть</strong> в <code>AltLauncher.exe</code>. Внутри выполняется <code>runClient</code> с <code>-Pminecraft_xmx</code>, <code>-Pminecraft_username</code>, <code>minecraft_username</code>, <code>minecraft_xmx</code>, <code>ALTCC_USERNAME</code> и <code>ALTCC_SKIN_FILE</code>.</p>
-          <div class="command-card">
-            <p>Отдельный installer:</p>
-            <pre><code>.\build-installer-for-launcher.bat</code></pre>
-          </div>
-        </div>
+        <a class="button button-primary" href="https://github.com/alekaaa467/altcc-visuals/releases/download/v3.0/AltLauncher-Setup.exe" download>Скачать инсталлер</a>
       </div>
     </section>
 
