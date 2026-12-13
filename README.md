@@ -4,11 +4,10 @@ Static GitHub Pages website for **Alt.cc Visuals**, a Minecraft **1.21.11 + Fabr
 
 - No build step.
 - No external tracking.
-- Liquid-glass UI inspired by Click GUI demos (categories, search, toggles, sliders).
+- Click GUI demo with categories, search, toggles and sliders; state persists per browser in `localStorage`.
 - Client-side accounts: profile name / GitHub login stored in `localStorage` only.
-- Demo menu state, configs and presets persist per browser in `localStorage`.
-- 3D skin preview uses the vendored MIT-licensed `skinview3d` bundle.
-- `skin3d.html`, `skinview3d.bundle.js`, `player-skin.png`, and `altcc.ico` are rendering assets.
+- The 3D skin preview has been removed; the hero uses `altcc-logo.png` instead.
+- `altcc-logo.png` is the attached Alt.cc logo and favicon.
 - Publish repository contents at the root with GitHub Actions Pages deployment.
 
 ## Local preview
