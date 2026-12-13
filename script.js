@@ -22,6 +22,21 @@
     });
   }
 
+  /* ---------- theme toggle ---------- */
+
+  const themeToggle = document.getElementById("theme-toggle");
+  const savedTheme = localStorage.getItem("altcc-theme");
+  if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.dataset.theme = "dark";
+      else delete document.documentElement.dataset.theme;
+      localStorage.setItem("altcc-theme", next);
+    });
+  }
+
   /* ---------- reveal on scroll ---------- */
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

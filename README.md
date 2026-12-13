@@ -4,7 +4,7 @@ Static GitHub Pages website for **Alt.cc Visuals**, a Minecraft **1.21.11 + Fabr
 
 - No build step.
 - No external tracking.
-- Minecraft-style visual pass with generated `grass.png`, `dirt.png` and `stone.png` textures.
+- Minimalist HappyVisual-style light interface with optional dark theme toggle; no Minecraft-block textures.
 - Click GUI demo with categories, search, toggles and sliders; state persists per browser in `localStorage`.
 - Client-side accounts: profile name / GitHub login stored in `localStorage` only.
 - The 3D skin preview has been removed; the hero uses `altcc-logo.png` instead.
