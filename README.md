@@ -1,25 +1,18 @@
-# Alt.cc Visuals
+﻿# Alt.cc — сайт и лаунчер
 
-Static GitHub Pages website for **Alt.cc Visuals**, a Minecraft **1.21.11 + Fabric** client.
+Официальная страница модификации **Alt.cc Visuals 3.0** для Minecraft 1.21.11 (Fabric).
 
-- No build step.
-- No external tracking.
-- Minimalist HappyVisual-style light interface with optional dark theme toggle; no Minecraft-block textures.
-- Click GUI demo with categories, search, toggles and sliders; state persists per browser in `localStorage`.
-- Client-side accounts: profile name / GitHub login stored in `localStorage` only.
-- The 3D skin preview has been removed; the hero uses `altcc-logo.png` instead.
-- `altcc-logo.png` is the attached Alt.cc logo and favicon.
-- The launcher installer is hosted as a GitHub Release asset: `v2.0/AltLauncher-Setup.exe`.
-- Publish repository contents at the root with GitHub Actions Pages deployment.
+Сайт: https://alekaaa467.github.io/altcc-visuals/
 
-## Local preview
+## Скачать
 
-```powershell
-python -m http.server 8080
-```
+Установщик лаунчера: https://github.com/alekaaa467/altcc-visuals/releases/latest/download/AltLauncher-Setup.exe
 
-Open `http://localhost:8080`.
+## Что внутри
 
-## Deploy
+- `index.html` — самодостаточная страница сайта (стили, шрифты, фото экрана загрузки и скрипты встроены).
+- Экран загрузки с фотографией «Зимний двор».
+- Интерактивный предпросмотр интерфейса Alt.cc: категории, поиск и переключатели модулей.
+- Разделы «Возможности», «Сборка 3.0» и FAQ.
 
-Push `main`. GitHub Pages serves this directory from `main / root`. In repository **Settings → Pages**, select **Deploy from a branch**, `main`, `/ (root)`. The `.nojekyll` file disables Jekyll processing.
+Установщик лаунчера публикуется в разделе Releases.
