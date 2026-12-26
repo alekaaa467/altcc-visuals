@@ -1,4 +1,4 @@
-﻿# Alt.cc — сайт и лаунчер
+# Alt.cc — сайт и лаунчер
 
 Официальная страница модификации **Alt.cc Visuals 3.0** для Minecraft 1.21.11 (Fabric).
 
@@ -6,7 +6,9 @@
 
 ## Скачать
 
-Установщик лаунчера: https://github.com/alekaaa467/altcc-visuals/releases/latest/download/AltLauncher-Setup.exe
+Установщик лаунчера (архив): https://github.com/alekaaa467/altcc-visuals/releases/latest/download/AltLauncher-Setup.zip
+
+Скачайте архив, полностью распакуйте его в папку и запустите `AltLauncher-Setup.exe` рядом с `.bin`-файлами.
 
 ## Что внутри
 
