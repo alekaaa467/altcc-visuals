@@ -307,6 +307,10 @@ footer .brand{color:#fff}
 .req-list b{color:#fff;font-weight:500}
 .req-list code{font-family:var(--mono);font-size:11.5px;color:#dcd4ff;background:rgba(183,166,255,.09);border:1px solid var(--line-soft);border-radius:5px;padding:1px 5px}
 @media (max-width:1000px){.download-grid{grid-template-columns:1fr}}
+
+/* download counters */
+.dl-stats{display:flex;align-items:center;justify-content:center;gap:6px;margin:-2px 0 2px;font-size:12.5px;color:rgba(255,255,255,.55)}
+.dl-count{color:#fff;font-family:var(--mono);font-size:11.5px;font-weight:500}
 </style>
 </head>
 <body class="is-loading">
@@ -686,6 +690,7 @@ footer .brand{color:#fff}
         <h3>Alt.cc Launcher</h3>
         <p class="dl-desc">Готовая сборка Alt.cc Visuals 3.0: лаунчер сам устанавливает Minecraft 1.21.11, Fabric, моды, конфиги и Java-рантайм.</p>
         <a class="pill white dl-btn" href="https://github.com/alekaaa467/altcc-visuals/releases/latest/download/AltLauncher-Setup.exe">Скачать лаунчер (.exe) <span aria-hidden="true">↗</span></a>
+        <div class="dl-stats">Скачано: <b id="dlCountLauncher" class="dl-count" aria-live="polite">…</b></div>
         <div class="req-grid">
           <div class="req-block">
             <h4>Что нужно для запуска</h4>
@@ -712,6 +717,7 @@ footer .brand{color:#fff}
         <h3>Alt.cc — мод для Fabric</h3>
         <p class="dl-desc">Клиентский мод Alt.cc Visuals: визуалы, эмоции, атмосфера, оптимизация и встроенный браузер. Подходит для собственной сборки Fabric.</p>
         <a class="pill white dl-btn" href="https://github.com/alekaaa467/altcc-visuals/releases/latest/download/alt-cc-1.0.jar">Скачать мод (.jar) <span aria-hidden="true">↗</span></a>
+        <div class="dl-stats">Скачано: <b id="dlCountMod" class="dl-count" aria-live="polite">…</b></div>
         <div class="req-grid">
           <div class="req-block">
             <h4>Что нужно для запуска</h4>
@@ -966,6 +972,46 @@ footer .brand{color:#fff}
       if (panel) panel.classList.toggle('open', !expanded);
     });
   });
+})();
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var targets = { 'AltLauncher-Setup.exe': 'dlCountLauncher', 'alt-cc-1.0.jar': 'dlCountMod' };
+  var nodes = {};
+  Object.keys(targets).forEach(function(name){ nodes[name] = document.getElementById(targets[name]); });
+  function plural(n){
+    n = Math.abs(Number(n)) % 100;
+    var n1 = n % 10;
+    if (n > 10 && n < 20) return 'раз';
+    if (n1 === 1) return 'раз';
+    if (n1 >= 2 && n1 <= 4) return 'раза';
+    return 'раз';
+  }
+  function render(name, count){
+    var el = nodes[name];
+    if (!el) return;
+    var num = Math.max(0, Number(count) || 0);
+    el.textContent = num.toLocaleString('ru-RU') + ' ' + plural(num);
+  }
+  function fail(){
+    Object.keys(nodes).forEach(function(name){ if (nodes[name]) nodes[name].textContent = 'нет данных'; });
+  }
+  if (!window.fetch) { fail(); return; }
+  fetch('https://api.github.com/repos/alekaaa467/altcc-visuals/releases/latest', { headers: { 'Accept': 'application/vnd.github+json' } })
+    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(rel){
+      var found = false;
+      (rel.assets || []).forEach(function(a){
+        if (Object.prototype.hasOwnProperty.call(nodes, a.name)) {
+          render(a.name, a.download_count || 0);
+          found = true;
+        }
+      });
+      if (!found) fail();
+    })
+    .catch(fail);
 })();
 </script>
 </body>
