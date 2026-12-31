@@ -287,6 +287,26 @@ footer .brand{color:#fff}
   .bars i{animation:none}
   *{transition-duration:.01ms!important}
 }
+
+/* download and requirements */
+.download-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dl-card{border:1px solid var(--line);border-radius:22px;padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.012));display:flex;flex-direction:column;gap:14px}
+.dl-card.hi{border-color:rgba(183,166,255,.38);box-shadow:0 0 0 1px rgba(183,166,255,.08),0 20px 70px rgba(105,84,217,.12)}
+.dl-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.dl-badge{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#dcd4ff;border:1px solid rgba(183,166,255,.35);background:rgba(183,166,255,.12);border-radius:999px;padding:5px 10px}
+.dl-size{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--faint)}
+.dl-card h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin:0}
+.dl-desc{font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.64);margin:-4px 0 0}
+.dl-btn{justify-content:center;width:100%;margin:2px 0 4px;text-decoration:none}
+.req-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.req-block{border:1px solid var(--line-soft);border-radius:14px;padding:14px 16px;background:rgba(255,255,255,.022)}
+.req-block h4{margin:0 0 9px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:500}
+.req-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:13px;line-height:1.45;color:rgba(255,255,255,.78)}
+.req-list li{position:relative;padding-left:14px}
+.req-list li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.85}
+.req-list b{color:#fff;font-weight:500}
+.req-list code{font-family:var(--mono);font-size:11.5px;color:#dcd4ff;background:rgba(183,166,255,.09);border:1px solid var(--line-soft);border-radius:5px;padding:1px 5px}
+@media (max-width:1000px){.download-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="is-loading">
@@ -334,6 +354,7 @@ footer .brand{color:#fff}
       <a href="#features">Возможности</a>
       <a href="#showcase">Интерфейс</a>
       <a href="#build">Сборка</a>
+      <a href="#download">Скачать</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="header-right">
@@ -346,6 +367,7 @@ footer .brand{color:#fff}
   <a href="#features">Возможности</a>
   <a href="#showcase">Интерфейс</a>
   <a href="#build">Сборка</a>
+  <a href="#download">Скачать</a>
   <a href="#faq">FAQ</a>
 </div>
 
@@ -649,6 +671,70 @@ footer .brand{color:#fff}
     </div>
   </section>
 
+  <!-- DOWNLOAD -->
+  <section class="section" id="download">
+    <div class="section-head">
+      <h2>Скачать Alt.cc</h2>
+      <p>Можно установить готовый лаунчер со сборкой или скачать только мод для своей установки Minecraft 1.21.11 на Fabric.</p>
+    </div>
+    <div class="download-grid">
+      <article class="dl-card hi">
+        <div class="dl-top"><span class="dl-badge">Лаунчер</span><span class="dl-size">≈ 424 МБ · Windows x64</span></div>
+        <h3>Alt.cc Launcher</h3>
+        <p class="dl-desc">Готовая сборка Alt.cc Visuals 3.0: лаунчер сам устанавливает Minecraft 1.21.11, Fabric, моды, конфиги и Java-рантайм.</p>
+        <a class="pill white dl-btn" href="https://github.com/alekaaa467/altcc-visuals/releases/latest/download/AltLauncher-Setup.exe">Скачать лаунчер (.exe) <span aria-hidden="true">↗</span></a>
+        <div class="req-grid">
+          <div class="req-block">
+            <h4>Что нужно для запуска</h4>
+            <ul class="req-list">
+              <li>Windows 8.1 / 10 / 11 (64-бит)</li>
+              <li>Интернет для первой установки Minecraft, библиотек и модов</li>
+              <li>Java устанавливать не нужно — лаунчер ставит рантайм сам</li>
+              <li>Права администратора не требуются — установка в папку пользователя</li>
+            </ul>
+          </div>
+          <div class="req-block">
+            <h4>Требования к ПК</h4>
+            <ul class="req-list">
+              <li><b>Процессор:</b> 4 ядра (Intel Core i3 / AMD Ryzen 3 или выше)</li>
+              <li><b>ОЗУ:</b> от 4 ГБ, рекомендуется 8 ГБ; для шейдеров и больших сборок — 16 ГБ</li>
+              <li><b>Видеокарта:</b> OpenGL 3.2+, рекомендуется 2+ ГБ видеопамяти; для шейдеров Iris — 4+ ГБ</li>
+              <li><b>Диск:</b> от 5 ГБ свободного места</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="dl-card">
+        <div class="dl-top"><span class="dl-badge">Мод</span><span class="dl-size">≈ 260 МБ · Minecraft 1.21.11</span></div>
+        <h3>Alt.cc — мод для Fabric</h3>
+        <p class="dl-desc">Клиентский мод Alt.cc Visuals: визуалы, эмоции, атмосфера, оптимизация и встроенный браузер. Подходит для собственной сборки Fabric.</p>
+        <a class="pill white dl-btn" href="https://github.com/alekaaa467/altcc-visuals/releases/latest/download/alt-cc-1.0.jar">Скачать мод (.jar) <span aria-hidden="true">↗</span></a>
+        <div class="req-grid">
+          <div class="req-block">
+            <h4>Что нужно для запуска</h4>
+            <ul class="req-list">
+              <li>Minecraft Java Edition 1.21.11</li>
+              <li>Fabric Loader 0.19.3+ (рекомендуется 0.19.5)</li>
+              <li>Fabric API 0.141.6+1.21.11 и Fabric Language Kotlin</li>
+              <li>Java 21 или новее</li>
+              <li>Положить <code>alt-cc-1.0.jar</code> в папку <code>mods</code> (только клиент, на сервере не требуется)</li>
+            </ul>
+          </div>
+          <div class="req-block">
+            <h4>Требования к ПК</h4>
+            <ul class="req-list">
+              <li><b>ОС:</b> Windows 10 / 11 (64-бит)</li>
+              <li><b>Процессор:</b> 4 ядра (Intel Core i3 / AMD Ryzen 3 или выше)</li>
+              <li><b>ОЗУ:</b> от 4 ГБ, рекомендуется 8 ГБ; выделить игре 2–4 ГБ</li>
+              <li><b>Видеокарта:</b> OpenGL 3.2+, рекомендуется 2+ ГБ видеопамяти; для шейдеров Iris — 4+ ГБ</li>
+              <li><b>Диск:</b> от 2 ГБ свободного места под игру, библиотеки и мод</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="section" id="faq">
     <div class="section-head">
@@ -692,6 +778,7 @@ footer .brand{color:#fff}
       <a href="#features">Возможности</a>
       <a href="#showcase">Интерфейс</a>
       <a href="#build">Сборка</a>
+      <a href="#download">Скачать</a>
       <a href="#faq">FAQ</a>
       <a href="https://github.com/alekaaa467/altcc-visuals/releases">GitHub Releases</a>
     </div>
